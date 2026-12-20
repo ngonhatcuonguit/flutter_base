@@ -37,8 +37,11 @@ void main() {
 
   Future<void> tap(WidgetTester tester, String label) async {
     final target = find.text(label);
-    await tester.ensureVisible(target);
-    await tester.tap(target);
+    if (target.hitTestable().evaluate().isEmpty) {
+      await tester.scrollUntilVisible(target.hitTestable(), 100);
+      await tester.pumpAndSettle();
+    }
+    await tester.tap(target.hitTestable());
     await tester.pumpAndSettle();
   }
 
@@ -104,7 +107,6 @@ void main() {
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await start(tester);
-    await tester.scrollUntilVisible(find.text('Ngôn ngữ'), 180);
     await tap(tester, 'Ngôn ngữ');
     await tap(tester, 'English');
     expect(tester.takeException(), isNull);

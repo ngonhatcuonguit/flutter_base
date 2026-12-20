@@ -1,0 +1,22 @@
+{
+  "@@locale": "en",
+  "settings": "Settings",
+  "appearance": "Appearance",
+  "system": "System",
+  "light": "Light",
+  "dark": "Dark",
+  "language": "Language",
+  "deviceLanguage": "Use device language",
+  "licenses": "Open source licenses",
+  "reset": "Restore defaults",
+  "resetTitle": "Restore default settings?",
+  "resetMessage": "The app will use the system theme and switch to Vietnamese.",
+  "cancel": "Cancel",
+  "confirm": "Restore",
+  "offline": "No network connection",
+  "saveFailed": "Could not save settings on this device.",
+  "retry": "Try again",
+  "empty": "Nothing here yet",
+  "loadError": "Could not load data.",
+  "startupError": "Could not start the app. Check the build settings."
+}

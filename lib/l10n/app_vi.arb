@@ -1,0 +1,22 @@
+{
+  "@@locale": "vi",
+  "settings": "Cài đặt",
+  "appearance": "Giao diện",
+  "system": "Hệ thống",
+  "light": "Sáng",
+  "dark": "Tối",
+  "language": "Ngôn ngữ",
+  "deviceLanguage": "Theo thiết bị",
+  "licenses": "Giấy phép mã nguồn mở",
+  "reset": "Khôi phục mặc định",
+  "resetTitle": "Khôi phục cài đặt mặc định?",
+  "resetMessage": "Ứng dụng sẽ dùng giao diện hệ thống và chuyển sang tiếng Việt.",
+  "cancel": "Hủy",
+  "confirm": "Khôi phục",
+  "offline": "Không có kết nối mạng",
+  "saveFailed": "Không thể lưu cài đặt trên thiết bị này.",
+  "retry": "Thử lại",
+  "empty": "Chưa có dữ liệu",
+  "loadError": "Không thể tải dữ liệu.",
+  "startupError": "Không thể mở ứng dụng. Hãy kiểm tra cấu hình bản dựng."
+}
